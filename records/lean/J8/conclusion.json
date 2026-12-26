@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "theorem": "C31.J8.equal_binary_upper",
+  "p": 3267,
+  "q": 4000,
+  "native_decisions": 65,
+  "binding": "eca293253dc4a33ede82d4055717cecccc830ee178dba02b21c0583dcfc89261",
+  "modules": {
+    "Draws": {
+      "input": "6dadf539e514bd85586b894038f10bd11aa6f03e8f453bc052eb6dfc54e94c9b",
+      "output": "9401a125eb3486cbbe0aa6dd81cd9aca7b54c6341466b1e3a59f00b1b8dc519c",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.643
+    },
+    "Subsequence": {
+      "input": "e394da70920cdfad3c88b6aa43f08766731ca01335a280e70a1473d697bbcd80",
+      "output": "af10d499223b4abb87b68ab8b0903b0264b26474a9986e283a0d75c23fba1898",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.411
+    },
+    "Saturation": {
+      "input": "d786ac7583d464832bdefc3616ef4a6656a0fc1da4b1032829e2e6a682797d0e",
+      "output": "9197583c5b38daee088f373b589927b15c7af68e0ffa94626468d0ff1fd6dbf3",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.253
+    },
+    "Wings": {
+      "input": "cd1a553cd238ece2c0a76fb614c3f8bc712e76ec62c084a299b1043651c8bc76",
+      "output": "9ce96ba0f103215908b68fe3af5a305f4b584871a6596628f720f9cd69fdd3c2",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.414
+    },
+    "Layers": {
+      "input": "7b126b9759bd09029ea17cdeb287b4b91810ebb57cb2f5abd9a1c2d6a2b6be9d",
+      "output": "17a3a31fd973812c307676477fca5b5a7f10f8484dc0d1abcbca7a1ab964fa2a",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 1.665
+    },
+    "Transfer": {
+      "input": "e9fb679b8aafcd5253c6203d25ea130c8c9e64761e9a91fa62da3591b7c7654c",
+      "output": "3ad4e0a0dbf45e6ac9fe0d67bfea98b944b107d15d06fe49ec96cb2dc3b771e7",
+      "log": "3bf119abd0f43cf9de9a9e77dc369bcff2403a623a158ba85597175fb820e2fb",
+      "seconds": 1.605
+    },
+    "Checks": {
+      "input": "711774cb07cee4e9aff79677c072e7246b52e69ff134cef28c748e3787146e61",
+      "output": "e668f634a1ef24f27060fcbd51243aab6c690959bf63343d34c85e3085ded867",
+      "log": "473a98f031909cbaf193e5da445c9ed47997434f9a48582cfacc9b5cff992543",
+      "seconds": 1.772
+    },
+    "Response": {
+      "input": "e0b66a96f733040d2a15153ccd5067fa1f455ff7897a97b4a946e693642ba51e",
+      "output": "1cc197bb4a0ebcabee9a74c8a28d651472ad027a87664e7fce437faaeefa16bc",
+      "log": "b0c1f6024c22568880581d7858779c2f11d3b9cdad3319ddeb848f413c3eade0",
+      "seconds": 1.675
+    },
+    "CarryChecks": {
+      "input": "5630347f59cac924fc87bb8e9367e00999e74f6f05d86455ecbbe2fce7263fc1",
+      "output": "cbf0868cacd1eb9008a71d7986bc02c683db226d0a7faeaee0f026f4229939bb",
+      "log": "7bd3c9eccd6619c1671bb0a6f71d2116f4705e0dae1cddbcc916c2a1105817c5",
+      "seconds": 1.743
+    },
+    "J8Final": {
+      "input": "0f537ec0513e06700e0b49f805cb7d7648df6f432eeac3ea7261366e0ef2bf22",
+      "output": "91f6ae1c9d615bb098b06511b7d0beb96cfdd388b612e0276fc6372ba5c10bde",
+      "log": "5cff645fec2087bd0442e9b750857fdf96ef42fed501c5896890e8e4a7b42ebc",
+      "seconds": 2.351
+    }
+  }
+}

@@ -1,0 +1,106 @@
+\section{What the unequal-length expansion can tell us}\label{sec:edge}
+
+There is an independent way to see the difficulty of carrying an asymptotic at saturation to the equal-length point. It also gives a constraint with which to compare future tilted tests. This section is not used to establish \cref{thm:main}.
+
+For two independent uniform words over $q\ge2$ letters let
+$f_q(r)=\lim_{n\to\infty}\E L_{\fl{rn},n}/n$. Concatenation on rational rays and the unit Lipschitz bound give this limit and a concave nondecreasing shape with $f_q(0)=0$, $f_q(r)\le\min(1,r)$ and $f_q(r)=r f_q(1/r)$ for $r>0$. Greedily embedding the shorter word in the longer takes a sum of independent geometric waiting times of mean $q$. The law of large numbers gives $f_q(r)=1$ for $r>q$, and continuity gives the same at $q$.
+
+Take as input the fixed-alphabet boundary expansion of the project preprint~\cite{XuBD} for the problem of Bukh and Dong~\cite{BD}.
+\begin{equation}\label{eq:bd}
+ f_q(q-s)=1-\kappa s^2+o(s^2),\qquad
+       \kappa=\frac{q+1}{4q^2(q-1)},\qquad s\downarrow0 .
+\end{equation}
+Here the length limit precedes the boundary limit. At the equal point $s=q-1$ is fixed. Define the support intercept
+\[
+              B(u)=\sup_{r\ge0}\{f_q(r)-ur\},\qquad 0\le u\le1.
+\]
+
+\begin{proposition}\label{prop:duality}
+The support intercept has the unique fixed point $f_q(1)/2$. For $u$ decreasing to zero, every maximizing $r_u$ satisfies
+\begin{align}
+       r_u&=q-\frac{u}{2\kappa}+o(u),\label{eq:slope}\\
+       B(u)&=1-qu+\frac{u^2}{4\kappa}+o(u^2).\label{eq:support}
+\end{align}
+Moreover, the shape properties above and even the exact quadratic germ in \eqref{eq:bd} allow \emph{every} value in $(2/(q+1),1)$ for the equal point. This last assertion is about abstract shapes satisfying these conditions.
+\end{proposition}
+\begin{proof}
+Concavity applied to $r$ and $1/r$ with respective weights $1/(1+r)$ and $r/(1+r)$ gives $2f_q(r)\le(1+r)f_q(1)$. Equality at $r=1$ identifies the fixed point, and monotonicity of $B$ gives uniqueness. For $u>0$ any maximizer is at most $q$. By \eqref{eq:bd} and monotonicity, $f_q(r)<1$ for every $r<q$, so the maximizers tend to $q$ as $u\downarrow0$. Writing $s=q-r_u$, comparison with $r=q$ gives $\kappa s^2/2\le us$ for small $u$. Hence $s=O(u)$. On bounded values of $s/u$, the excess over $1-qu$, divided by $u^2$, converges uniformly to $z-\kappa z^2$ at $z=s/u$. The unique maximum at $1/(2\kappa)$ proves both expansions, without differentiating a remainder.
+
+The equal-point value is below one. It exceeds $2/(q+1)$ since for $r=q-s$ the ratio $2f_q(r)/(1+r)$ exceeds $2/(q+1)$ for small positive $s$. Conversely, prescribe $2/(q+1)<g<1$. For a small $d>0$ define
+\[
+ T_d(r)=
+ \begin{cases}
+ 1-\kappa d^2+2\kappa d(r-q+d),& 0\le r\le q-d,\\
+ 1-\kappa(q-r)^2,&q-d\le r\le q,\\
+ 1,&r\ge q .
+ \end{cases}
+\]
+This function is positive, concave and nondecreasing for small $d$. Its perspective $rT_d(1/r)$ is also concave and nondecreasing, the latter because $T_d(0)\ge0$. On $r>0$ take
+\[
+ F_d(r)=\min\left\{r,1,\tfrac g2(1+r),T_d(r),rT_d(1/r)\right\},\qquad F_d(0)=0.
+\]
+The minimum is concave, nondecreasing, symmetric under the required perspective, and $1$-Lipschitz since $F_d(r)\le r$. As $d\downarrow0$, $T_d(1)\to1$ and $qT_d(1/q)\to q>1$. Thus for small $d$ we have $F_d(1)=g$, and on a left neighborhood of $q$ only the displayed quadratic branch is active. The shape saturates at $q$. These are abstract examples, with no claim that additional random word laws realize them.
+\end{proof}
+
+For the binary model, \cref{prop:certificate} supplies the support inequality $B(u)\le u$ at $u=-\log x/\log y$. It constrains the fixed point directly. In contrast, \eqref{eq:support} describes the intercept near zero and cannot locate its fixed point by itself.
+
+\subsection{An obstruction to recovering the expansion by directional tests}
+
+One might use two different length factors in the moment argument to trace the support curve from its endpoint to its fixed point. Even allowing arbitrary histories for the prices, these tests have a restriction near saturation. Use $\PP_0$ for the original law and $Z^X_i,Z^Y_j$ for products of positive reciprocal prices. Each factor uses only the history and the new letter of its own word.
+
+\begin{proposition}\label{prop:tilt}
+Suppose $t>0$, $b\le1$ and the unpadded scores satisfy
+\[
+  M_{ij}=\exp\{t(L_{i,j}-ai-bj)\}Z^X_iZ^Y_j,\qquad
+                         \sup_{i,j}\E_0 M_{ij}\le C<\infty .
+\]
+Then
+\begin{equation}\label{eq:tilt}
+       3t(2a+b-1)\ \ge\ \log\cosh(t(1-b)).
+\end{equation}
+In particular, if a family achieves $b=1-2a+(4/3+o(1))a^2$ as $a\downarrow0$, then $\limsup t\le 2$. If instead the horizontal axis is constrained by $e^{-ta}Z\le99/100$ for both choices at each history, then $b>1-1.9934a$.
+\end{proposition}
+\begin{proof}
+Represent bits by signs. We couple the two words while preserving their separate laws. Fix $m\ge1$, generate $m+1$ fair independent letters of $Y$, and greedily match its prefix in $X$. Let $J_k$ be the number matched after $k$ steps, $J_0=0$, and $S_k=Y_{J_{k-1}+1}$. For $0\le\eta<1/2$ generate $X$ successively under the law
+\[
+ p_k=\E_\eta(S_k\mid X_{<k}),\qquad
+ \PP_\eta(X_k=z\mid Y,X_{<k})
+     =\tfrac12(1+\eta z(S_k-p_k)).
+\]
+Here $p_1=0$, and later $p_k$ are determined by the preceding steps. Averaging over $S_k$ shows that $X_k$ is fair given $X_{<k}$. On a hit the next target is a fresh fair sign. On a miss the same target equals $-z$. Bayes' rule gives
+\begin{align*}
+ p_{k+1}
+    &=-z(1-zp_k)(1-\eta(1+zp_k))/2
+       =(p_k-z+\eta z(1-p_k^2))/2,\\
+ \E_\eta(p_{k+1}^2\mid X_{<k})
+    &=\{p_k^2+(1-\eta(1-p_k^2))^2\}/4\le (p_k^2+1)/4 .
+\end{align*}
+Thus $\E_\eta p_k^2\le1/3$. Summing hit probabilities,
+\[
+ c_m=m^{-1}\sum_{k=1}^m\E_\eta(1-p_k^2)\ge 2/3,\qquad
+             \E_\eta J_m=m(1+\eta c_m)/2.
+\]
+Use $N=J_m+1$. We have $L_{m,N}\ge J_m$ and $\E_\eta\log Z^X_m=0$. Inclusion of the price of $Y_j$ is the event $J_m\ge j-1$, decidable using only $Y_{<j}$ and the independent uniforms generating $X$ up to the specified hit. Thus $\E_\eta\log Z^Y_N=0$ as well. The extra letter in $N$ matters here. Nonnegativity gives $\E_0 M_{m,N}\le(m+1)C$ by summing over the possible endpoints.
+
+Let $d(v)=\big((1+v)\log(1+v)+(1-v)\log(1-v)\big)/2$. Its power series has nonnegative even coefficients and zero constant term. Since $|S_k-p_k|\le2$, the relative entropy of this coupling satisfies
+\[
+ D(\PP_\eta\Vert\PP_0)=\sum_{k=1}^m\E_\eta d(\eta(S_k-p_k))
+       \le\tfrac14 d(2\eta)\sum_{k=1}^m \E_\eta(S_k-p_k)^2
+       =\tfrac14 mc_m d(2\eta).
+\]
+Apply log Jensen to $M_{m,N}\,d\PP_0/d\PP_\eta$ under the coupling and rearrange. This yields
+\[
+ 2t(2a+b-1)\ge c_m\{2\eta t(1-b)-d(2\eta)\}
+             -4(\log((m+1)C)+tb)/m.
+\]
+With $2\eta=\tanh(t(1-b))$ the braces equal $\log\cosh(t(1-b))\ge0$. Sending $m$ to infinity proves \eqref{eq:tilt}.
+
+For the binary expansion in \eqref{eq:support}, suppose $t\ge T>2$ along a subsequence. Convexity makes $\log\cosh(ts)/t$ nondecreasing in $t>0$ for fixed $s$. Thus $4a^2+o(a^2)\ge \log\cosh(T(1-b))/T=2Ta^2+o(a^2)$, a contradiction. For the fixed axis constraint, reciprocity gives $ta\ge-\log(99/100)>1/100$. Write $v=(2a+b-1)/a\ge0$. Were $v\le33/5000$, the same monotonicity would give, for $r=(2-33/5000)/100$,
+\[
+    \frac{99}{500000}\ge\frac{3v}{100}
+       \ge\log\cosh((2-v)/100)\ge\frac{r^2}{2+r^2}>\frac{99}{500000}.
+\]
+The penultimate inequality uses $\cosh r\ge1+r^2/2$ and $\log(1+s)\ge s/(1+s)$ for $s\ge0$. This proves the last assertion.
+\end{proof}
+
+The two consequences take the length limit separately for each test. Only the comparison of the quadratic coefficient with the actual shape uses \eqref{eq:bd}. The restriction is on upper certificates with bounded moments, and gives no lower bound on the original shape.

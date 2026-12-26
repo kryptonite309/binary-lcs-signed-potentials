@@ -1,0 +1,293 @@
+{
+  "status": "pass",
+  "examples": [
+    {
+      "width": 2,
+      "all_bitstrings_through": 6,
+      "optional_bit_repeats": 1,
+      "ordered_prefix_pairs": 16129,
+      "first_arm_extensions": 32258,
+      "observed_response_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "wrong_rule_counterexamples": {
+        "enter_without_beta": {
+          "x": "",
+          "y": "001",
+          "u": 0,
+          "wrong": 0,
+          "correct": 1
+        },
+        "skip_renumbering": {
+          "x": "00",
+          "y": "",
+          "u": 1,
+          "wrong": 1,
+          "correct": 2
+        },
+        "drop_old_mask": {
+          "x": "010",
+          "y": "",
+          "u": 0,
+          "wrong": 2,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "width": 5,
+      "all_bitstrings_through": 6,
+      "optional_bit_repeats": 3,
+      "ordered_prefix_pairs": 61009,
+      "first_arm_extensions": 122018,
+      "observed_response_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "wrong_rule_counterexamples": {
+        "enter_without_beta": {
+          "x": "",
+          "y": "000001",
+          "u": 0,
+          "wrong": 0,
+          "correct": 1
+        },
+        "skip_renumbering": {
+          "x": "00000",
+          "y": "",
+          "u": 1,
+          "wrong": 1,
+          "correct": 2
+        },
+        "drop_old_mask": {
+          "x": "010000",
+          "y": "",
+          "u": 0,
+          "wrong": 2,
+          "correct": 3
+        }
+      }
+    },
+    {
+      "width": 8,
+      "all_bitstrings_through": 6,
+      "optional_bit_repeats": 4,
+      "ordered_prefix_pairs": 63001,
+      "first_arm_extensions": 126002,
+      "observed_response_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "wrong_rule_counterexamples": {
+        "enter_without_beta": {
+          "x": "",
+          "y": "000000001111",
+          "u": 0,
+          "wrong": 0,
+          "correct": 1
+        },
+        "skip_renumbering": {
+          "x": "00000000",
+          "y": "",
+          "u": 1,
+          "wrong": 1,
+          "correct": 2
+        },
+        "drop_old_mask": {
+          "x": "000011110000",
+          "y": "",
+          "u": 0,
+          "wrong": 2,
+          "correct": 3
+        }
+      }
+    }
+  ]
+}

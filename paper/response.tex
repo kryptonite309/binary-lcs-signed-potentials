@@ -1,0 +1,98 @@
+\section{Replacing arbitrarily long auxiliary edges by four columns}\label{sec:response}
+
+The remote input in \cref{sec:test} can be constrained by keeping a longer history on each edge. We show that, for a fixed base and a precise class of local tests, all those lengths together cost just four columns of variables. We also prove a quantitative converse. This section is independent of the computation in \cref{sec:data}.
+
+\subsection{A response at the end of a retained edge}
+
+Fix a base width $w\ge1$, a closed set of base pairs $s=(A,B)$ and prices as in \eqref{eq:price}. In this section all letters are absolute bits, including in the definition of a response. Let $X,Y$ denote two padded prefixes and $X^-$ the word $X$ with its last $w$ letters removed. Put
+\[
+   m(h)=L(X^-,Yh)-L(X^-,Y),\qquad
+   n(h)=L(Xh,Y^-)-L(X,Y^-),\qquad h=0,1.
+\]
+Here $L$ denotes ordinary subsequence length. Each response belongs to $\mathcal M=\{0,1\}^2$. Neither is assumed independent of the words or of the other response. If $d=(v,b)$ is the oldest digit of $A$, set
+\[
+                   (\Phi_d m)(h)=(1-b)\max\{m(h),\ind_{\{v=h\}}\}.
+\]
+Adding a bit $u$ to $X$ has two effects that we need.
+\begin{enumerate}
+\item The incoming change at the far end of $B$ is precisely $n(u)$. Thus the updated base pair is $T(s,n,u)=T_{u,n(u)}s$.
+\item The new first response is $\Phi_d m$. Indeed the shortened first word gains the letter $v$, and its change against $Y$ is $b$. Apply \eqref{eq:local} at each of the two possible next letters of $Y$.
+\end{enumerate}
+The updated second response is unnecessary for this direction. With
+\[
+ W_s(n,u)=\tfrac12 x Z(\ell(A),u)y^{\Delta(s,u,n(u))},
+ \qquad
+ \mathcal Q_s(m,n)=\sum_{u=0,1}W_s(n,u)P_{T(s,n,u)}(\Phi_d m),
+\]
+test four numbers $P_s(m)$ at each base pair by requiring, for all $m,n\in\mathcal M$,
+\begin{align}
+ H_s(m,n)&:=P_s(m)+P_{\sigma s}(n)\ge1,\label{eq:masks}\\
+ H_s(m,n)&\ge\mathcal Q_s(m,n)+\mathcal Q_{\sigma s}(n,m).\label{eq:maskstep}
+\end{align}
+Both orientations use the same two responses. With actual prefixes, the outgoing first potential requires precisely the updated first response, and the transposed direction requires the updated second one. Substitution of the actual responses gives \eqref{eq:flux} just as before. Thus \cref{prop:certificate} holds for this test as well. At fixed parameters it is a linear feasibility problem with four variables and at most sixteen pairs of inequalities per base pair.
+
+\subsection{The comparison class}
+
+For $k\ge0$, append $k$ older digits to each base arm, called tails $a,b$. Each tail is an arbitrary word in the digit alphabet and is ordered newest first. Test \emph{all} pairs of tails. At each orientation allow an arbitrary pair of outer input bits, one per possible new letter, before processing the tail of the opposite arm. Only the base and the first tail may enter the potential $F_s(a)$. The price may see the letters of the first base arm only. In particular, the comparison does not cover joint dependence of $F$ on both tails, restrictions using simultaneous realizability of the tails, or use of the additional letters for pricing.
+
+Write $\mathcal M(a)=\Phi_a(\mathcal M)$, where the oldest digit acts first. For an empty tail take $\mathcal M(a)=\mathcal M$. The response reaching the base ranges precisely over this set. For the $X$ extension let $a'$ be the length-$k$ prefix of $d::a$. Then
+\begin{equation}\label{eq:track}
+              m\in\mathcal M(a)\quad\Longrightarrow\quad
+                        \Phi_d m\in\mathcal M(a').
+\end{equation}
+Indeed the removed oldest digit merely changes the admissible initial response. The extended test is \eqref{eq:masks}--\eqref{eq:maskstep} with $P_s(m)$ replaced by $F_s(a)$, $P_{\sigma s}(n)$ by $F_{\sigma s}(b)$ and the first outgoing potential by $F_{T(s,n,u)}(a')$, with the corresponding substitution in the other direction. The quantifiers on $m,n$ now range over $\mathcal M(a),\mathcal M(b)$.
+
+\begin{theorem}[Four-column reduction]\label{thm:fold}
+For any $k$ a feasible length-$k$ test gives a four-column test with the same parameters and at least the same minimum mass and slack. Conversely let a four-column table satisfy \eqref{eq:masks}--\eqref{eq:maskstep}. Put $H=\max_{s,m}|P_s(m)|$ and $L_*=\max_{s,n,u}2W_s(n,u)$. For every $k\ge1$ there is a length-$k$ table of mass at least one losing at most
+\[
+                8H L_*^w(\rho/2)^k
+\]
+in the slack of \eqref{eq:maskstep}. Consequently the infimum of the upper bounds from the four-column test equals the infimum over all finite tail lengths in the comparison class.
+\end{theorem}
+
+\begin{proof}
+For the first implication set
+\[
+                  P_s(m)=\min_{a:\,m\in\mathcal M(a)} F_s(a).
+\]
+All minima exist. For $m=(0,0)$ repeat a digit of increment one. Otherwise choose any $v$ with $m(v)=1$ and repeat $(v,0)$ starting with input $m$. For given $m,n$ choose minimizing tails independently and take compatible outer inputs. The combined mass is unchanged at this pair. By \eqref{eq:track} the corresponding outgoing entries of the new table are at most those of the old table, separately for each letter. The weights are positive, proving the assertion even for signed entries.
+
+For the converse, fix $k\ge1$. Set $D_0(s,a)=\max_{m\in\mathcal M(a)}P_s(m)$. Recursively define
+\begin{equation}\label{eq:refund}
+ D_{j+1}(s,a)=
+  \max_{\substack{m\in\mathcal M(a)\\ n\in\mathcal M}}
+   \left[P_s(m)+\sum_u W_s(n,u)
+     \big\{D_j(T(s,n,u),a')-P_{T(s,n,u)}(\Phi_d m)\big\}\right].
+\end{equation}
+The sequence is nondecreasing by \eqref{eq:track} at the first step and monotonicity thereafter. Notice that $n$ is chosen before $u$. We bound the difference between consecutive iterates. Write
+\[
+ (\mathcal K f)(s,a)=\max_{n\in\mathcal M}\sum_u W_s(n,u) f(T(s,n,u),a'),
+ \qquad A(a)=\ind_{\{|\mathcal M(a)|>1\}} .
+\]
+The first difference is at most $2H\mathcal K A$, since a successor with singleton image contributes zero inside braces. For subsequent differences subtract the two maxima using a maximizer for the larger one. This gives $D_N-D_{N-1}\le 2H\mathcal K^N A$.
+
+At depth $N=w+k$, the tail contains exactly the first $k$ appended digits. A tail can have nonsingleton image only when all its increments are zero and all its letters coincide. A digit of increment one erases every distinction. In the absence of such digits, seeing both letters forces both responses to one. For any strategy in the iterated maxima, including one depending on the entire past, there are therefore at most $2^{w+1}$ contributing letter strings. Each has weight at most $(\rho/2)^k(L_*/2)^w$. It follows that
+\[
+          0\le D_N-D_{N-1}\le 4H L_*^w(\rho/2)^k=:E_k .
+\]
+Use $F=D_{N-1}$. For given tails and compatible responses, apply \eqref{eq:refund} in both orientations and add. After \eqref{eq:maskstep} the two outgoing sums for $F$ are bounded by the two $D_N$ values. The discrepancy from the two $F$ values is at most $2E_k$. Since $F\ge D_0$, the mass bound holds.
+
+Finally replace $x$ by $x/(1+2E_k)$. The outgoing sum scales by the same factor, while the combined mass is at least one. This is sufficient for feasibility. The loss in the numerical upper bound is at most $2\log(1+2E_k)/\log y$, tending to zero. With originally positive slack, one may keep $x$ unchanged once $2E_k$ is smaller than that slack.
+\end{proof}
+
+\subsection{The unit edit model}\label{sec:seven}
+
+The same reduction has a seven-column form for 91a. We detail the differences, as replacing a letter at unit cost changes the state space. Write $D$ for the distance and store as the digit increment $r$ the \emph{negative} of the forward cost change. Let $m(h)=D(X^-,Yh)-D(X^-,Y)$, and define $n$ symmetrically. Single-letter edits give
+\[
+ \mathcal M=\{(i,j)\in\{-1,0,1\}^2: |i-j|\le1\}.
+\]
+The digit rule used in~\cite{ED,ED8} gives, for $d=(v,r)$,
+\[
+ (\Phi_dm)(v)=r,\qquad
+ (\Phi_dm)(1-v)=\min\{1,r+\ind_{\{m(1-v)\ge0\}}\}.
+\]
+Indeed the three incoming costs, relative to the new base height, are $1$, $r+1+m(h)$ and $r+\ind_{\{v\ne h\}}$. The map preserves the seven-element set. To realize any prescribed output, choose its smaller entry for $r$ and its position for $v$. A constant input of $-1$ gives two equal entries, and an input of zero gives the larger entry when the outputs differ. Iteration gives preimages at every depth.
+
+Now use $W=\frac12 x Z t^{\Delta}$ with forward cost change $\Delta$, $0<t<1<x$, and $xtZ\le\rho<1$ on each axis. The padding argument uses the weight $x^{i+j}t^{D}$ times the two price products. The padded distance is at most the unpadded distance, and on the axes it equals the length difference. Thus the uniform moment bound and Jensen give a lower bound $2\log x/(-\log t)$ for the limiting cost. The test permits all seven outer input pairs independently on the two sides.
+
+For the reverse comparison a match fixes its coordinate. A mismatch transmits two possible values only if the previous coordinate can be $-1$ and can also be larger. Hence all letters in an ambiguous tail must agree. Its first $k-1$ chronological digits must have $r=-1$, giving $\Delta=1$. The last may have $r=-1$ or $0$. The same argument now yields $E_k=2H L_*^{w+1}(\rho/2)^{k-1}$ per orientation. The adjustment $x/(1+2E_k)$ remains greater than one for large $k$. Thus the two suprema of lower bounds coincide in the corresponding class. No numerical improvement for unit edit distance is inferred from the LCS computation.

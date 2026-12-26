@@ -1,0 +1,72 @@
+\section{A finite upper test}\label{sec:test}
+
+\subsection{The information stored at a corner}
+
+Orient the first word downwards and the second to the right. With empty-word values zero, the grid of longest common subsequences satisfies
+\begin{equation}\label{eq:dp}
+ H_{i,j}=\max\{H_{i-1,j},H_{i,j-1},H_{i-1,j-1}+\ind_{\{X_i=Y_j\}}\}.
+\end{equation}
+Indeed either a last index can be omitted, or both last indices are used and must be paired. Conversely each term can be realized or improved by an admissible subsequence. Adjacent increments are zero or one, as can also be seen by removing the newly added letter.
+
+Fix a width $w\ge1$. At a corner with both lengths at least $w$, retain a state $S=(A,B)$. The first arm $A$ consists of the last $w$ letters of the first word and their increments on the right edge leading to the corner. The second arm $B$ uses the second word and the bottom edge. Each arm is ordered newest first. In the mathematical test one can use the actual letters throughout. The involution $\sigma$ swaps $A$ and $B$.
+
+To add a letter $u$ to the first word, take an input $c\in\{0,1\}$ at the far end of $B$. Process $B$ from the oldest to the newest digit. If its current digit is $(v,b)$ and the incoming change is $c$, compute
+\begin{equation}\label{eq:local}
+ d=\max\{b,c,\ind_{\{u=v\}}\}-b,\qquad
+ b'=b+d-c .
+\end{equation}
+Replace this digit by $(v,b')$ and carry $d$ to the next cell. The two predecessor heights, after subtracting the upper left height, are precisely $b$ and $c$. Thus \eqref{eq:local} is \eqref{eq:dp} and both new increments are bits. The final carry $\Delta$ is the increment at the new corner. Prepend $(u,\Delta)$ to $A$ and discard its oldest digit. Denote the updated pair by $T_{u,c}S$, where the subscript $c$ now denotes the original input to the row.
+
+It suffices to have a finite set $\arm$ of pairs containing the seed with both arms equal to $w$ copies of $(0,1)$, closed under the swap and every $T_{u,c}$. One choice is obtained from all squares of side $w$ filled by \eqref{eq:dp} with arbitrary incoming top and left increments in $\{0,1\}$. The two incoming edges start at a common height. Both outgoing edges give the arms. Closure follows by adding a row and removing the oldest row. The new top still has bit increments. In particular, this set need not describe only corners attainable from empty words.
+
+\subsection{Prices and signed functions}
+
+Write $\ell(A)$ for the letter string of the first arm. Assign a positive factor $Z(\ell(A),u)$ to the next bit. It depends only on the letters in that arm. Assume that
+\begin{equation}\label{eq:price}
+ Z(v,0)Z(v,1)=1,\qquad xZ(v,u)\le\rhow<1,\qquad 0<x<1<y .
+\end{equation}
+Only histories occurring on the tested set need these properties. The symbols $x,y$ are scalars. Let $P:\arm\to\RR$ be signed and set
+\[
+ Q(S)=\frac{x}{2}\sum_{u=0}^1 Z(\ell(A),u)
+           \max_{c=0,1}\big\{ y^{\Delta(S,u,c)}P(T_{u,c}S)\big\}.
+\]
+The maximum is taken after the multiplication, separately for each possible new letter. Our local inequalities are
+\begin{equation}\label{eq:localtest}
+ P(S)+P(\sigma S)\ge1,\qquad
+ P(S)+P(\sigma S)\ge Q(S)+Q(\sigma S).
+\end{equation}
+One can replace one in the first inequality by any uniform positive constant, by rescaling. The two components of the left side need not be individually nonnegative.
+
+\begin{proposition}\label{prop:certificate}
+If \eqref{eq:price} and \eqref{eq:localtest} hold, then for every $i,j\ge0$,
+\[
+            \E L_{i,j}\le-\frac{\log x}{\log y}(i+j).
+\]
+In particular $x^{2b}y^a>1$ for positive integers $a,b$ implies $\gam<a/b$.
+\end{proposition}
+\begin{proof}
+Prepend $w$ zeros to both prefixes and denote their new LCS length by $l_{ij}$. On either axis $l=w$, and $l_{ij}\ge w+L_{i,j}$ by concatenation. At the initial corner every digit is $(0,1)$. Let $\corner$ be the current state. All subsequent states belong to $\arm$. The actual change at the remote end of a row may depend on both full prefixes and on the new letter. Both choices are available in $Q$.
+
+Let $Z^X_i$ and $Z^Y_j$ be the products of the successive letter prices in the two words, starting from the pads. There is no price on the pad itself. Since the next bit in each word is conditionally fair, \eqref{eq:price} gives $\E\log Z^X_i=\E\log Z^Y_j=0$. Set
+\[
+ M_{ij}=x^{i+j}y^{l_{ij}}Z^X_i Z^Y_j,\qquad
+ F_{ij}=\E[M_{ij}P(\corner)],\qquad G_{ij}=\E[M_{ij}P(\sigma\corner)] .
+\]
+Conditional on the full prefixes, the expected signed contribution of the first direction after an extension is at most $M_{ij}Q(\corner)$. Transposing the problem gives the corresponding bound $M_{ij}Q(\sigma\corner)$ in the second direction. Therefore
+\begin{equation}\label{eq:flux}
+ F_{i+1,j}+G_{i,j+1}\le F_{ij}+G_{ij},\qquad
+                 \E M_{ij}\le F_{ij}+G_{ij}.
+\end{equation}
+No independence between neighboring vertices is used.
+
+Put $B_m=\sum_{i+j=m}(F_{ij}+G_{ij})$. Summing the first inequality over the whole layer yields
+\begin{align*}
+ B_{m+1} &\le B_m+F_{0,m+1}+G_{m+1,0}\\
+         &\le B_m+2\|P\|_\infty y^w\rhow^{m+1}.
+\end{align*}
+The only unpaired terms are the two axis terms, where the score is fixed and the letter products obey \eqref{eq:price}. The second inequality in \eqref{eq:flux} gives $\E M_{ij}\le B_{i+j}$, now using positivity of each combined contribution. Hence there is a common finite bound $B$ on $\E M_{ij}$. Jensen's inequality gives
+\[
+          (i+j)\log x+(w+\E L_{i,j})\log y\le\log B.
+\]
+Apply this at $(ki,kj)$, use $\E L_{ki,kj}\ge k\E L_{i,j}$ by disjoint concatenation, divide by $k$ and pass to the limit. On the diagonal this gives $\gam\le-2\log x/\log y$. Taking logarithms of $x^{2b}y^a>1$ yields the strict claim.
+\end{proof}

@@ -1,0 +1,68 @@
+\section{A rational witness}\label{sec:data}
+
+\subsection{The table}
+
+We apply the response test with $w=8$. To generate the row index, form the sets of pairs of output edges of squares of side $1$ through $8$ with arbitrary incoming bit increments. For side one take both letters and both incoming increments. To extend an existing square append a row and column, choosing their letters and their two new incoming increments independently. Process their old cells first and their shared corner last by \eqref{eq:dp}. Retain each distinct output only once. Equivalently, any square in the larger enumeration restricts to one in the preceding enumeration. This gives the set described in \cref{sec:test}. For the proof, containment of the seed and closure of the actual list under transposition and all required transitions suffice.
+
+Encode each digit $(v,b)$ as $2v+b$. Encode an arm in base four, with newest digit least significant. Write $\alpha$ for the newest letter of $A$. Normalize both arms by complementing all letters if $\alpha=1$. This leaves all increments unchanged. Write $a,b$ for the normalized arm codes and sort by $4^8a+b$. The result has $66\,394\,558$ rows, in $33\,201\,327$ orbits under swapping and renormalizing. Index the four columns by
+\[
+                      m(\alpha)+2m(1-\alpha).
+\]
+The newest letter is determined afresh for each lookup, in particular after a swap. The file \texttt{c81675.i32} contains the four signed little-endian 32-bit integers of each row, starting with row and column zero. Its SHA-256 digest is
+\begin{center}\small\ttfamily
+f7dcdd058d05567103877775874323b407bc53628e79f2d6c57f0f44681a2dd0
+\end{center}
+
+Take $D=10^{12}$, $X=789103727338$, $Y=1786038430751$, $x=X/D$, $y=Y/D$. With the newest letter indexed by zero, put
+\[
+                 U=\sum_{k=1}^7 2^{k-1}\ind_{\{v_k\ne v_0\}}.
+\]
+The file \texttt{c81675.json} contains the zero-indexed array \texttt{z} of $128$ integers $Z_U$. Charge $Z_U/D$ for agreement with $v_0$ and $D/Z_U$ for disagreement. The range $982829402031\le Z_U\le1071603830155$ gives $100X Z_U\le99D^2$ and $100X\le99Z_U$, so $\rhow=99/100$ suffices. Direct integer comparison gives
+\begin{equation}\label{eq:scalar}
+                  X^{8000}Y^{3267}>D^{11267}.
+\end{equation}
+
+\subsection{Local checks}
+
+For each row $s$ form its transpose and look up both orientations of each nonfixed orbit. Compute the four possible successor states in each orientation, one for each letter $u$ and input $c$. Look up their entries at all four updated responses. For each of the sixteen joint choices of $m,n$, form the following sums using those data.
+\begin{align*}
+  H &= P_s(m)+P_{\sigma s}(n),\\
+  R &= \sum_{u=0,1} \tfrac12 x Z(\ell(A),u)y^{\Delta(s,u,n(u))}
+                P_{T_{u,n(u)}s}(\Phi_d m)
+        + \text{the transposed sum}.
+\end{align*}
+In the latter sum exchange $s$ and $\sigma s$, $m$ and $n$, and use the oldest digit of the new first arm. The checks are $H\ge1$ and $H\ge R$. The procedure uses the \emph{same} $m$ in the first outgoing lookup and as input to the transposed transition, and likewise for $n$.
+
+An exact integer computation by clearing the positive denominators finds $415\,722$ negative entries in the table, but minimum combined mass $164$. Over all $531\,221\,232$ joint checks on swap orbits the minimum of $H-R$ exceeds $145.30$. A second computation constructs the row transitions by bit subtraction and verifies closure on the supplied keys. It rounds each multiplier of a positive entry up to the next multiple of $2^{-30}$, and each multiplier of a negative entry down, allowing equality for exact multiples. The resulting lower bound for every slack is $155934608481/2^{30}$. It uses signed 64-bit arithmetic for the final sums. The entries have magnitude less than $2^{29}$ and the scaled multipliers at most $2^{31}$, so four products and the scaled mass fit. The exact checks, \eqref{eq:scalar} and \cref{prop:certificate} prove \cref{thm:main}.
+
+\subsection{Refining two scalars}\label{sec:refine}
+
+With the price vector and all table entries fixed we can sharpen the bound and certify how far these two remaining parameters can go. Write $f=1/x$. Dividing $R$ by $xH$ in each test gives an affine function of $y$ since the two possible gains are zero and one. Hence every feasible choice satisfies $f\ge a+by$ for each such line. Select the two lines specified below. The response columns use the relative convention on each of the two arms.
+\[
+\begin{array}{rcccl}
+ \text{row}&m&n&\text{line}&\text{property}\\\hline
+ 44040762&1&0&a_1+b_1y& b_1=0\\
+ 4126081&3&0&a_2+b_2y& b_2>0
+\end{array}
+\]
+Set $f_0=a_1$, $y_0=(a_1-a_2)/b_2$. The exact fractions and the short integer comparisons are in \texttt{auto-c81675.json}. Repeating the full exact test at $x=1/f_0$, $y=y_0$ gives the same minimum mass, two zero slacks and no negative slacks. The axis conditions hold. For $t=\log f_0/\log y_0$, direct rational bounds give
+\begin{equation}\label{eq:tight}
+ 0.816747085171189 < 2t < 0.816747085171190,\qquad
+             b_1 y_0 < t f_0 < b_2 y_0 .
+\end{equation}
+For example, to bound a logarithm of $v>1$, put $u=(v-1)/(v+1)$. Sum $2\sum_{i=0}^{23}u^{2i+1}/(2i+1)$ and bound the remainder above by $2u^{49}/(49(1-u^2))$. Thus $\gam<0.81674708517119$.
+
+For any feasible pair $(f,y)$, the first line for $y\le y_0$ and the second for $y\ge y_0$ imply
+\[
+                   f\ \ge\ f_0\big(1-t+t\,y/y_0\big)
+                     \ \ge\ f_0(y/y_0)^t=y^t .
+\]
+The weighted arithmetic--geometric mean inequality is strict unless $y=y_0$. Consequently the choice $(f_0,y_0)$ uniquely minimizes $2\log f/\log y$ for this fixed table, prices and set of tests. The left endpoint in \eqref{eq:tight} gives no lower bound on $\gam$.
+
+\subsection{Formal verification and discovery}
+
+The Lean proof begins with the finite uniform model and identifies the grid recursion with the maximum length over genuine subsequences. Padding and the order of the random letters are handled explicitly. The transfer uses the limiting diagonal mean. The rectangle statement follows by concatenation with the transpose and the diagonal supremum. The formal response rule uses absolute bits, converting to relative indices only at lookup. The comparison with finite one-sided tails is formalized separately for strict rational targets.
+
+The general implication from a checked response table to the bound uses only the standard Lean axioms. The concrete theorem \texttt{C31.J8.equal\_binary\_upper} and its rectangle corollary also use 65 instances of \texttt{native\_decide}, one for initialization and the rest for disjoint ranges of rows. The checker tests both bit complements. It validates decoded lookups, and reuses a transposed row only if it has smaller index and decodes to the required state. The proof descends on the index. Local rational inequalities are checked by exact integer multiplication. Neither the index hints nor correctness of the square generator are hypotheses. Native evaluation requires trust in the compiled implementation. The companion theorem \texttt{C31.R8.equal\_binary\_upper} gives the refinement with the same number of native decisions. Its large power comparison is reduced to a short chain of integer bounds evaluated in the kernel. Both calculations, including the rectangle corollaries, were built again in separate working directories with a shared pinned toolchain and dependency cache. A fresh kernel replay accepts the native axioms and does not independently evaluate their contents.
+
+The numerical search minimized squared positive violations of the local inequalities, normalizing the mean entry. We started with smaller widths and used weighted discrepancies between the two possible letters to adjust log prices. The final proposed entries were scaled and rounded to integers. The search procedure is unnecessary for validation.

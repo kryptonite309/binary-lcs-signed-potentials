@@ -1,0 +1,28 @@
+rebuilding keys for R8
+size 1 7 cpu 0.001661
+size 2 84 cpu 0.001746
+size 3 924 cpu 0.001868
+size 4 9504 cpu 0.002582
+size 5 92518 cpu 0.01008
+size 6 860112 cpu 0.105747
+size 7 7687928 cpu 0.882384
+size 8 66394558 cpu 9.48699
+rows 22799477 cpu 29.1342
+PASS C31.R8.equal_binary_upper 81674708517119 100000000000000 65
+PASS R8 every_rectangle
+{
+  "status": "passed",
+  "numerator": 3267,
+  "denominator": 4000,
+  "states": 66394558,
+  "minH": 164,
+  "min_residual": 155934608481,
+  "scale": 1073741824,
+  "data": "f7dcdd058d05567103877775874323b407bc53628e79f2d6c57f0f44681a2dd0",
+  "parameters": "2793e95b70d67e24005946c699e7c50e94d813ba267685e84b8066c0877df9e0",
+  "witness": "b012b5a6863395e4df393cb898f6a82f5e3c05492adc4a23e9ba342c548cb9e8",
+  "source": "46b3ced8104fb563f990d34cc20f783569af85b626494c4049aaf52c5fc6ecf3",
+  "rows": "932b2c987f86141cf363e0102e6dc178fb19d22f76b40d8de4c8a4facf76fa2e",
+  "numpy": "2.2.6"
+}
+PASS R8

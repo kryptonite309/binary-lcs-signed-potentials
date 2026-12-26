@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "controls": {
+    "original": "accepted",
+    "subtract_144": "accepted",
+    "subtract_145": "rejected: negative exact slack (4159)",
+    "interchange_singletons": "rejected: negative exact slack",
+    "truncated": "rejected: input size/read",
+    "zero": "rejected: combined potential below one",
+    "duplicate_key": "rejected: unsorted or repeated key",
+    "bad_price": "rejected: reciprocal price",
+    "bad_exponent": "rejected: power test"
+  }
+}

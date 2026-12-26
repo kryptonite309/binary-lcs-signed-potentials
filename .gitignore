@@ -1,0 +1,10 @@
+/evidence/c81675.i32
+/formal/.lake/
+/results/
+/audit/carry-exact/.build/
+__pycache__/
+*.pyc
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/main.pdf

@@ -1,0 +1,66 @@
+\section*{Availability and scope}
+
+The release includes the signed table \texttt{c81675.i32} as a separate asset. The source archive contains the price vector, index generator, checkers, formal sources and verification records. The checks were run within a single project. No external human replication is claimed. Supplementary Lean controls on a width-five table exercise shifts in the index, false complement flags, a missing seed, incorrect prices, collapsed response columns and insufficient mass. Rejection of a proposed witness makes no assertion about the truth of its numerical target.
+
+The argument proves an upper bound. It does not identify the exact value or establish optimality at fixed width. The support calculation in \cref{sec:edge} is a separate deduction from the cited unequal-length asymptotic. The numerical theorem and its Lean proof do not depend on that preprint.
+
+\paragraph{Author contributions.} The author set the research priorities and directed the project.
+
+\paragraph{AI assistance.} OpenAI Codex assisted with proof exploration, formal and computational verification, literature review, and manuscript preparation.
+
+\begin{thebibliography}{99}
+\bibitem{CS}
+V. Chv\'atal and D. Sankoff.
+\href{https://doi.org/10.2307/3212444}{Longest common subsequences of two random sequences}.
+\emph{J. Appl. Probab.} \textbf{12} (1975), 306--315.
+
+\bibitem{Lueker}
+G. S. Lueker.
+\href{https://doi.org/10.1145/1516512.1516519}{Improved bounds on the average length of longest common subsequences}.
+\emph{J. ACM} \textbf{56} (2009), article 17, 1--38.
+
+\bibitem{catalogue}
+T. Tao and contributors.
+\href{https://github.com/teorth/optimizationproblems/blob/0252d21c8a4dc44298e489a7945e2aa716ed4b7d/constants/31a.md}{Chv\'atal--Sankoff constant for a binary alphabet}.
+Optimization problems catalogue, entry 31a. Snapshot \texttt{0252d21}, accessed 26 December 2026.
+
+\bibitem{Tomar}
+T. S. Tomar.
+\href{https://doi.org/10.5281/zenodo.24414179}{Certified upper bounds for the Chv\'atal--Sankoff constant}.
+Zenodo, 2026. \href{https://github.com/tejasvi/chvatal-sankoff-certificates/tree/e921137f4ec5d6e964de75ebb85031718da03198}{Code and certificates}, revision \texttt{e921137}.
+
+\bibitem{Gu}
+A. Gu.
+\href{https://github.com/fireflySentinel-experiments/optimization-constants-llm-experiment/blob/87ea4fb29209436e83dd5d7871986fc6a3696d9f/chvatal-sankoff-constant/PROOF.md}{A strict upper bound for the binary Chv\'atal--Sankoff constant}.
+Proof and checker, 14 December 2026, revision \texttt{87ea4fb}.
+
+\bibitem{Tir}
+N. Tiruviluamala.
+\href{https://github.com/theslyprofessor/opt-certs-2026-12/blob/059163751e408b5b9ebebb0ce750ddda023480d0/C_31a_ub_v2/verify_c31a_ub_v2.py}{Exact rational/integer certificate for $C_{31a}$}.
+Public verifier, December 2026, revision \texttt{0591637}.
+
+\bibitem{Fra}
+Z. Frazier.
+\href{https://github.com/zfrzr/chvatal-sankoff/tree/a5133e699ba73fed76d8d934a90968df6fb67a78}{Certified lower bounds above 0.8 for the Chv\'atal--Sankoff constant via a symmetric dynamic-programming automaton}.
+2026, revision \texttt{a5133e6}.
+
+\bibitem{ED}
+J. Xu.
+\href{https://github.com/kryptonite309/binary-edit-distance-squares/tree/a9fa94ce55ac85e8afd9989c2aadbc6ce96d9557/paper}{Signed potentials on edit-distance squares}.
+Working paper, 21 December 2026, revision \texttt{a9fa94c}.
+
+\bibitem{ED8}
+J. Xu.
+\href{https://github.com/kryptonite309/binary-edit-distance-squares/tree/d368ddff0670bd3ec87234eb0b68da980884bcd4/width-eight}{Signed potentials and five-column certificates for random binary edit distance}.
+Working paper, 23 December 2026, revision \texttt{d368ddf}.
+
+\bibitem{BD}
+B. Bukh and Z. Dong.
+\href{https://arxiv.org/abs/2009.05869}{Longest common subsequences between words of very unequal length}.
+arXiv:2009.05869.
+
+\bibitem{XuBD}
+J. Xu.
+\href{https://doi.org/10.5281/zenodo.25617200}{The quadratic deficit for longest common subsequences of unequal random words}.
+Zenodo preprint, 25 December 2026.
+\end{thebibliography}

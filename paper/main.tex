@@ -1,0 +1,44 @@
+\input{style}
+\newcommand{\shortname}{Signed potentials for binary longest common subsequences}
+\newcommand{\gam}{\gamma_2}
+\newcommand{\upper}{\frac{3267}{4000}}
+\newcommand{\arm}{\mathcal S}
+\newcommand{\corner}{S_{ij}}
+\newcommand{\rhow}{\rho}
+\hypersetup{pdftitle={A signed-potential upper bound for the binary Chvatal--Sankoff constant}}
+\title{\vspace{-2em}\bfseries\Large A signed-potential upper bound for the binary\\Chv\'atal--Sankoff constant}
+\contactline
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $\gamma_2$ be the limiting expected length per letter of a longest common subsequence of two independent fair binary words of equal length. We prove $\gamma_2<0.81675$, with a refinement to $0.81674708517119$. The proof uses a finite table on two edges of the ordinary dynamic programming grid. Each orientation may contribute a signed amount. A local inequality bounds their combined mass when summed over a full antidiagonal, while reciprocal letter weights have zero expected logarithm. A single certificate applies to all aspect ratios. For a fixed visible grid and prices, we replace every length of auxiliary history in a class of one-sided tests by four columns of variables per state. The converse construction loses exponentially little slack and gives the same strict bounds. Unit-cost edit distance admits a seven-column analogue. We give integer verifiers and a Lean proof from the independent-word definition to the strict numerical bound, with native evaluation for the finite checks.
+\end{abstract}
+
+\section{Main result}
+
+Let $X_1,X_2,\ldots$ and $Y_1,Y_2,\ldots$ be independent sequences of independent fair bits. Let $L_{i,j}$ be the length of a longest common subsequence of the two prefixes of lengths $i$ and $j$. Thus both sets of selected positions increase strictly, and at each selected pair the letters agree. Concatenation and Fekete's lemma give the Chv\'atal--Sankoff limit~\cite{CS}
+\[
+ \gam=\lim_{n\to\infty}\frac{\E L_{n,n}}{n}
+      =\sup_{n\ge1}\frac{\E L_{n,n}}{n}.
+\]
+
+\begin{theorem}\label{thm:main}
+For all nonnegative integers $i,j$ with $i+j>0$,
+\[
+             \E L_{i,j}<\frac{3267}{8000}(i+j).
+\]
+Moreover $\displaystyle\gam<\upper=0.81675$.
+\end{theorem}
+
+The rectangle conclusion also follows from the diagonal one by concatenating a rectangle with its transpose~\cite[Lemma~2.2]{Fra}. The proof supplies one uniform coefficient strictly smaller than $3267/8000$. Strict inequalities on each finite diagonal separately would not suffice for the strict limiting statement. For example at aspect ratio $7/5$ the limiting mean per letter of the shorter word is less than $0.9801$. The linear bound improves the trivial limit $\min(1,r)$ throughout $3267/4733\le r\le4733/3267$.
+
+The reference point for this result is the 26 December 2026 snapshot of the public optimization catalogue~\cite{catalogue}. Its smallest listed binary upper bound is $0.8219629193816215$, marked as a candidate. That entry~\cite{Tir} uses the history-thirteen certificate of Tomar~\cite{Tomar}, based on Lueker's automaton~\cite{Lueker}, and Gu's run-shortening and relative-entropy refinement~\cite{Gu}. The comparison is with the listed bounds, without assuming that any of those computations are correct or that the list exhausts concurrent work. Our argument makes no use of their numerical inputs.
+
+The two arms, consisting of letters and increments at a dynamic programming corner, are also used in Frazier's lower-bound automaton~\cite{Fra}. Where that process chooses a direction and fixes its outer input, we sum both directions and maximize over admissible remote inputs. Our upper test must accommodate every actual conditional continuation of a truncated grid. It permits the two possible remote inputs for each new bit. The signed summation, reciprocal word prices and use of information from beyond the visible square adapt the approach of the earlier unit-cost edit-distance manuscripts~\cite{ED,ED8}. Here we retain the two possible increments at the remote end as a joint response to both letters. This gives the four-column rule of \cref{sec:response}. The distance allowing only insertion and deletion is $i+j-2L_{i,j}$, whereas a unit-cost substitution may be cheaper. The present numerical result does not give the same improvement for the latter model.
+
+\input{test}
+\input{response}
+\input{data}
+\input{edge}
+\input{end}
+\end{document}

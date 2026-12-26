@@ -1,0 +1,408 @@
+{
+  "prefix": "J8",
+  "keys": "b012b5a6863395e4df393cb898f6a82f5e3c05492adc4a23e9ba342c548cb9e8",
+  "parameters": "2793e95b70d67e24005946c699e7c50e94d813ba267685e84b8066c0877df9e0",
+  "data": "f7dcdd058d05567103877775874323b407bc53628e79f2d6c57f0f44681a2dd0",
+  "width": 8,
+  "n": 66394558,
+  "p": 3267,
+  "q": 4000,
+  "pieces": [
+    [
+      0,
+      1048576
+    ],
+    [
+      1048576,
+      1048576
+    ],
+    [
+      2097152,
+      1048576
+    ],
+    [
+      3145728,
+      1048576
+    ],
+    [
+      4194304,
+      1048576
+    ],
+    [
+      5242880,
+      1048576
+    ],
+    [
+      6291456,
+      1048576
+    ],
+    [
+      7340032,
+      1048576
+    ],
+    [
+      8388608,
+      1048576
+    ],
+    [
+      9437184,
+      1048576
+    ],
+    [
+      10485760,
+      1048576
+    ],
+    [
+      11534336,
+      1048576
+    ],
+    [
+      12582912,
+      1048576
+    ],
+    [
+      13631488,
+      1048576
+    ],
+    [
+      14680064,
+      1048576
+    ],
+    [
+      15728640,
+      1048576
+    ],
+    [
+      16777216,
+      1048576
+    ],
+    [
+      17825792,
+      1048576
+    ],
+    [
+      18874368,
+      1048576
+    ],
+    [
+      19922944,
+      1048576
+    ],
+    [
+      20971520,
+      1048576
+    ],
+    [
+      22020096,
+      1048576
+    ],
+    [
+      23068672,
+      1048576
+    ],
+    [
+      24117248,
+      1048576
+    ],
+    [
+      25165824,
+      1048576
+    ],
+    [
+      26214400,
+      1048576
+    ],
+    [
+      27262976,
+      1048576
+    ],
+    [
+      28311552,
+      1048576
+    ],
+    [
+      29360128,
+      1048576
+    ],
+    [
+      30408704,
+      1048576
+    ],
+    [
+      31457280,
+      1048576
+    ],
+    [
+      32505856,
+      1048576
+    ],
+    [
+      33554432,
+      1048576
+    ],
+    [
+      34603008,
+      1048576
+    ],
+    [
+      35651584,
+      1048576
+    ],
+    [
+      36700160,
+      1048576
+    ],
+    [
+      37748736,
+      1048576
+    ],
+    [
+      38797312,
+      1048576
+    ],
+    [
+      39845888,
+      1048576
+    ],
+    [
+      40894464,
+      1048576
+    ],
+    [
+      41943040,
+      1048576
+    ],
+    [
+      42991616,
+      1048576
+    ],
+    [
+      44040192,
+      1048576
+    ],
+    [
+      45088768,
+      1048576
+    ],
+    [
+      46137344,
+      1048576
+    ],
+    [
+      47185920,
+      1048576
+    ],
+    [
+      48234496,
+      1048576
+    ],
+    [
+      49283072,
+      1048576
+    ],
+    [
+      50331648,
+      1048576
+    ],
+    [
+      51380224,
+      1048576
+    ],
+    [
+      52428800,
+      1048576
+    ],
+    [
+      53477376,
+      1048576
+    ],
+    [
+      54525952,
+      1048576
+    ],
+    [
+      55574528,
+      1048576
+    ],
+    [
+      56623104,
+      1048576
+    ],
+    [
+      57671680,
+      1048576
+    ],
+    [
+      58720256,
+      1048576
+    ],
+    [
+      59768832,
+      1048576
+    ],
+    [
+      60817408,
+      1048576
+    ],
+    [
+      61865984,
+      1048576
+    ],
+    [
+      62914560,
+      1048576
+    ],
+    [
+      63963136,
+      1048576
+    ],
+    [
+      65011712,
+      1048576
+    ],
+    [
+      66060288,
+      334270
+    ]
+  ],
+  "files": {
+    "J8Rows0.lean": "c1e7bec3082d59786b7474fb5c22ae5aeb80e7a476cc07eefc2a2800a372759e",
+    "J8Rows1.lean": "86befef835a97c99e83f2b6742218f9e9cddb150a932d65fd0740c16bc76b95a",
+    "J8Rows2.lean": "98b48e650516a121d49eea033710ad6fb605c201d3f112fc6ed72fa7b2f9dab6",
+    "J8Rows3.lean": "bcc720256598bd006c22b16b68e86047888ed367fbb89f162eca4beeea52d407",
+    "J8Rows4.lean": "8c20e7066e327134adb6f40ce4518557599b3c446657d79ee461964b069527ee",
+    "J8Rows5.lean": "365d17f71d5818f9cedf8dcfdaeba47660e57a051e41d528da959500d06853cc",
+    "J8Rows6.lean": "6f20f6d4011babd05a3bffb4f266da00ad2b6a1f6872f9532b78fd11b8f8aa0f",
+    "J8Rows7.lean": "40f74661493a6bd6e2642741600be0226596826bc0f11f8e5ec6ee12e764ad17",
+    "J8Rows8.lean": "96beff5cb1d160271c1dc807a0b458cd27b0bb2e465741dfddce2e2f99617f1a",
+    "J8Rows9.lean": "93e8889360499bb3de65cf986c8868beafcf6a67025010c8567f3f3713c017d1",
+    "J8Rows10.lean": "dcf7660b9c9ccc7d4247b2a9fec3b84e7941126d5fed38081e339896df8d2919",
+    "J8Rows11.lean": "2815dffb9109c0795e8bb7d0f6a4242fe91eed172ee8bf83cce209ce9bb91843",
+    "J8Rows12.lean": "9447eb66a700f23c24064ce55915d4e657e40faeb8717ff0d02daca771bbd8be",
+    "J8Rows13.lean": "f33f2bf3fae71834f60e43f0888015a1f6b1ce52d12cec051796570931e1b350",
+    "J8Rows14.lean": "caebe2add3198a1f071c2f750b71a2dad2248cf860886e91c08e13fcd12307f7",
+    "J8Rows15.lean": "b1ff3bc85d83c9b01f80e84d4430593c0c02010c4399a3edba847b4f26566e2f",
+    "J8Rows16.lean": "a9aa1123c43456aec4234f99fef432b89db052cdec6f5a0aec6ba3abb42a33bb",
+    "J8Rows17.lean": "3d77eac868bb313338c425c775cdb2549b062e8f3b9f0406e2f1179624a5bad0",
+    "J8Rows18.lean": "f1ba82c7f00749b1ebcaec1f5c180ffd2dbeca3ca084cdc15af358b1c33e00cf",
+    "J8Rows19.lean": "34bf2a2733e3296c4bcdf28030261e51b7792ddbe7df1dd7f7fbb8847f7bb2de",
+    "J8Rows20.lean": "21471e039a7f7b9868846219c35b9b8c0a7d7d917291ce49d0470033b44e753f",
+    "J8Rows21.lean": "83131626c5acb67e494618a2ab565c5f9e7e1cb92c62baa71f485da0759dc5f7",
+    "J8Rows22.lean": "e7a0170957e5b7983a4cb1136171139ba84944d562c0a3f0a87ec1b95a1a8ff8",
+    "J8Rows23.lean": "dd9537b25c4cf97a68ec025c15cfbb9b50410d642ad27d8e41d76625ce6c54bc",
+    "J8Rows24.lean": "94767b00944c18651a7a70395ae08d13d05884230068fa476251e09b1f85fe84",
+    "J8Rows25.lean": "5d367cdf02f866b676dc6e89d0cfa6446254f30b9d4d21ff8bb03476ba175563",
+    "J8Rows26.lean": "6ce0e45770daf6c5759fea13b4d90a35aa710ef7bb49fba34e6c573a8cfae26a",
+    "J8Rows27.lean": "729d7ba9fd02842fa11a0fea6e7f610a06cb289a6465c6997176dfb4e7a3272b",
+    "J8Rows28.lean": "9924cc0cd07e67d16a35907a3415b1d69935a0e0ff0305d9e7fdf6bd130d0ec8",
+    "J8Rows29.lean": "19742edf056d29c964f8b0142e8bb78df59bf7759fa099777c17a3609640027c",
+    "J8Rows30.lean": "e2978bb1fa48d86112a69b82346d6b2250266f6cab343be0cb6d69d6ec4fab54",
+    "J8Rows31.lean": "0702688c9539797d8300c13cb6c05f348ac2c48eb0895190a86b04373ba5ae2f",
+    "J8Rows32.lean": "0e1255541eaaecdcc3d3029b232ffd6985089c3909b9a8498be58316a78b38bd",
+    "J8Rows33.lean": "802a819301f30ef209b4f901cc359501907278f3e2f73421cfa47a635b469e56",
+    "J8Rows34.lean": "b0b02f6d888ea2713ae51d984e6e560a8cfe72da186e2d3b135012d441fee941",
+    "J8Rows35.lean": "122388bf4fb32bf42b28247c312bfdebe98cced34df88e4f8295499dda26a3c8",
+    "J8Rows36.lean": "afb3d9df9f9f94a8f5a1404e98f3101f1e30e5daa6f9231280973cc2c447e592",
+    "J8Rows37.lean": "1826ad9c97b7d7a28ef25caa9404b5da217ccd1b0152d5b021f449df3315757f",
+    "J8Rows38.lean": "c0efbc13a444e09bf3b36495f379a6cb87adaccbb16bdb478897171f72843c10",
+    "J8Rows39.lean": "dbd015de9772cf5754ac0a3e3b8572fa3c744792a06970497e7ba8548cb691fe",
+    "J8Rows40.lean": "e5da076d07ae95f74b0017dcd2a5793e6503db91c71d67f8e5a53522f97ddb7c",
+    "J8Rows41.lean": "31454f054d20e8a7c8c8855588c616659453fe91de9ea97c40140f0995729e05",
+    "J8Rows42.lean": "0f3a566ecc22cd38301b42c622ea6fc3657ad44efda51ee88ce0b342a1b68ef6",
+    "J8Rows43.lean": "c8d2c2d13d46017ff81bbfdcfcf0a236e9a81c628705e8ada48184015ce1ee70",
+    "J8Rows44.lean": "f0b453cf630b29b4302b98dcaae61028bc67ddcd9eed3e1d6848160fd9e3ae86",
+    "J8Rows45.lean": "b7d08f80e5b476df9b2f1f44f3e8d17373ca7ef6dd51b6335bf7bb079e886f39",
+    "J8Rows46.lean": "83aa8e7d733982c6dc9bdced162d1fc12871891fac9ff3152345f3e7e5858999",
+    "J8Rows47.lean": "f03c98bd019b48c8c098dcbab1f8654cde6d0a46b6df4d73a76fbfcd0b2548ff",
+    "J8Rows48.lean": "b4e26aab31f8bb697632b16aafeb33e6fe4f90ef63edb3ac131f0329699a5855",
+    "J8Rows49.lean": "806c6c29a9b366006fffe8c0a1d68ba5704f98890bcae3e70234422f4476fac8",
+    "J8Rows50.lean": "3a154b9d3e5c9fa57267f8538f193c9fee8b9a615fb4c87ed5efb1f787657bb4",
+    "J8Rows51.lean": "95e59e6f0c4a3d0ea87ce9abae6c74ae16e34dc4277374888dcb049e902aecf3",
+    "J8Rows52.lean": "9e4a181cbbc84f884d61eec24ea3056e84967cb114ab08281240f855eb07a7e9",
+    "J8Rows53.lean": "a2d4b1c9310a0c57d880b96ddd87d5e42fe522dfc5268a7d1cbdcb0631887282",
+    "J8Rows54.lean": "cd0a8c84a9386767d69ec27a341119a30bbc468b371eba0927f6e7ef2d8a8e60",
+    "J8Rows55.lean": "f65698449f5021eede007baac53e1fe5115916e2c9da7ebba46cab62693464fd",
+    "J8Rows56.lean": "21ef912862b51b6318834e295b2746fc237d85887aab36d860963f8b9ee6892b",
+    "J8Rows57.lean": "9d87976693a333c38be81bed44205db2779601284ab6234bbcca08b61f0b2f25",
+    "J8Rows58.lean": "ddb337dc200a642bf317112aedf994cbe3b2a994311fa5b50b24482b39209d2d",
+    "J8Rows59.lean": "af3759deedcdaae7f31ad2a103a52308742470a80a4f073cfd519717639f322f",
+    "J8Rows60.lean": "204a709c62018c9dd09daf238e33812657f0aeef4b5badd70cc024b2e4e3fea5",
+    "J8Rows61.lean": "4540a6cfae9e675e1c92d989d63ce0f122ee4137059adb06022987ad7eab9021",
+    "J8Rows62.lean": "4a126524337d529b4fb0c90502f83d6688fbb6258fefd51335d45dd9b732241d",
+    "J8Rows63.lean": "696ccd6b063a0f24b94856c7c28f3d12e895e4686ddbad2fbb8b47f3590402f5",
+    "J8Dir0.lean": "116d65bd9d729e071f4e6e59d876e54ddb69e958de165e60ea87d7bbfb010925",
+    "J8Dir1.lean": "e14773ce602d0e872a9de282a4cb057400da4bf65691cde908c8eb4ef7abb324",
+    "J8Dir2.lean": "de7ac63be5535e436167d52f0dc5524383fd24aeaaefdde754e609fe046c5afe",
+    "J8Dir3.lean": "e11c4df412c826ea9762f57346c23f282f20af79280a463c1c1f5f7cd292b824",
+    "J8Dir4.lean": "f71bffd6c9249c242c48f96d3deb12df66545b57ab6049acf0a22cde792add5b",
+    "J8Dir5.lean": "d6efbd10e6e9f181ae1a3397a4f7bd560327c46ed67cd6d91c245e4489ecc091",
+    "J8Dir6.lean": "9ae1e96497a1bc93000c8a6ac767c23c9efb6408c6bcc15a60c1920aa34d6e53",
+    "J8Dir7.lean": "a11aab41a72773e5a3d3e73d2eda4f2475de83a96e74076e38316f0bd142bc69",
+    "J8Table.lean": "23060418e399e076ddc39b63db0cb215f8149d6e66ef4d739a5b23a68e5ab7fd",
+    "J8Start.lean": "d6b423db819ce928b5840ffab861073016052f088689e25292c6ead39f3c128c",
+    "J8Part0.lean": "7c6bc65e1a07e2b8851a11213f1a3f589101e6431d09b6240519c0e797c8025e",
+    "J8Part1.lean": "02c0f9708a3ef7fdbe3cbffcefb4abc8eefe6da195cb996c20107208a3201be5",
+    "J8Part2.lean": "dd8a47766da3bf6a6c343231c08790cd92973b512c07a3134eabcfdf4ae68aad",
+    "J8Part3.lean": "e72ec3e9f39945d4f20b6673e67b32c5d0f08e6c4083f60c3b45a677913530af",
+    "J8Part4.lean": "7719f65b26264cd47cf355ca0229d2c04c0397b671643414bce813afd7790bd8",
+    "J8Part5.lean": "871aec648766e3450c9d6dd3d4ee0a43df32a4a98e3d14773e74ba3fd3996427",
+    "J8Part6.lean": "daa0a3a01eb750933e7426599f7b119360a103e7b87772cbfedc9565787b22f0",
+    "J8Part7.lean": "61a4ca93d6e075f28d47f7f171488d9576ef7c68d54da40eaec488cbe6a6746a",
+    "J8Part8.lean": "c68825fccf6cba6d2cc8efaf58e692f64e10346bc5aa09012582e5d678d74da5",
+    "J8Part9.lean": "7cf70d407119e2c0bf7abc6e99765ac913e14078fb477da86a5b6e3c48cb4429",
+    "J8Part10.lean": "cf9004ded0e61ae446a7dbb5aad8ae0ff48f55538728694d2e5327a7fadf208c",
+    "J8Part11.lean": "c37770bdc93e66e9dd6a941e94621bd5b45f0e9aacb65d54deb9f6f453b65402",
+    "J8Part12.lean": "b61546f67b70dc9de55b54759c84acccef52d5ca3912bb5717f6017d7cbc137e",
+    "J8Part13.lean": "626b2c698d524389d9adfdda585ce431e4dd5bb2d6b8bace9bab9d747b66e2f9",
+    "J8Part14.lean": "ad63d74973b48f49aabee3037f7e6694744c85472ecd7583b2a5d8bdfdfbd8b4",
+    "J8Part15.lean": "d6a3f524b8ff97f2b830901e6ffa65349ccc644f57247b265a02a19484ded3be",
+    "J8Part16.lean": "8ef2a5d5ee1179922698013a261d2fb9b649fba7cfbe56ad1b986cab34cabf1d",
+    "J8Part17.lean": "793b8ce88b939ba01a48377941604903d58ac4dacfe7a7f0d211e8649281a77d",
+    "J8Part18.lean": "8fb87d2ab4c9bc3d65d154b5844a131a45b0185c2d225ce0630cce54b98fcc56",
+    "J8Part19.lean": "8d4d01863c4e84ec398d6f8ee0e1d35340da4f4c4c28c27aefc21fdd1fc656dd",
+    "J8Part20.lean": "0897d24d62b8c5cf78dc4a33f2cd26a9757e7659e0f7d9f9330c7d1e30527632",
+    "J8Part21.lean": "c9abccbe6627f73499725af440fda9944e6640ffdae577e59a0b3df4ffe7d43f",
+    "J8Part22.lean": "c5a730b20eb13732737d9d9fa72dbdf8e8ed943d6f43f855694196184d6f82c3",
+    "J8Part23.lean": "7c4828529a23b472a1c11417c4c8c9dd04d7f7e0735b3778671743cf8778df25",
+    "J8Part24.lean": "3151b3b124b0b85e04162bcc24be5f159a435dc47db94e31733a3617066a41ff",
+    "J8Part25.lean": "85a909701f03253677aad37a58199dd845bd9c282fcec7d5c3bee1cb09bfcdef",
+    "J8Part26.lean": "5a8d372bda8e15a01f868e16cd68ac74b39ae5d124dd77187f551aaee44b2381",
+    "J8Part27.lean": "52af6a4c684a9b346f6f5bc5f36ca041f8441f3c4ff26a42a67e523bf9683088",
+    "J8Part28.lean": "126e559260f4a17207ae7a0dcdc117d92526d07b8e77c4d661bb0db8b41f7688",
+    "J8Part29.lean": "bffacb936047f83bdb30b8c47b532905789d221c97c807423ff90ac7a19f6db8",
+    "J8Part30.lean": "e290768a526ae4db5b5b346fc6da00c85104f65c0112a3d6df5b2749fa95a94f",
+    "J8Part31.lean": "7f40eda0e2649e16808d3ced2dba2b4b0a243eff7c95787eeeea43cbac2a7407",
+    "J8Part32.lean": "d43b8bc70d4a792a8e26005e72065d1980d3e0d0da92fad98789ef0e094f3015",
+    "J8Part33.lean": "16dbf4a4bef7883c18bd0d4b6f03b5a827e77bb3a2fd939041fc5eb5024fdc21",
+    "J8Part34.lean": "16c87ac9b7b0a5c551ae6a835666ec47f64e02cd49d4c21b2c044ba0de94a15c",
+    "J8Part35.lean": "2ef0d0266df82d638b1e9522b7b1c549461948dbdf54d897b871979b47220e48",
+    "J8Part36.lean": "2e3b927f381f47c4586bc03217f28d02a041ac2a1bc1a08c62f7d1bb34050e54",
+    "J8Part37.lean": "029e5ac0a10db11477f09089ea04bc1444baec22a90c477a8cb231fb2f832346",
+    "J8Part38.lean": "ea39123c760213812cbe1003b0da7e393431f93da45def0da57d5db3e14f0188",
+    "J8Part39.lean": "8c323c67f6b77a25a24c5c7e3efd62a99057a5190b38cb1c0ccda5421ea39802",
+    "J8Part40.lean": "d5b038245ed2c56b34bc8a06e45bc7d190276855395a8c5b785f322ec35d9a76",
+    "J8Part41.lean": "e50560b700f4db180f0c8d959f12698a2f214e29722facfcb47bca7c772a7525",
+    "J8Part42.lean": "5af0393be516113a5f5a395173c5539a642b430c762eddf001207d43d22d0191",
+    "J8Part43.lean": "467d07c92ad9adeb18219487ecc364c3cee684c83380772334616d7c85f38ae7",
+    "J8Part44.lean": "db5018a4bdd1d2b5cad924ab22d73535c64f9ea73640eb9e8307f104d6838d5b",
+    "J8Part45.lean": "42e291c9fc9e45afa7018d8baf9ccedca89bbe2e4854d130279f963c9ce3eeab",
+    "J8Part46.lean": "57fd9ec8a6d4cb7dcd6dde3419a57f066944fc120db66707c795bd18b20b6aa7",
+    "J8Part47.lean": "af8bbba31ddacbb414f16ffd129c14a332867505da924c420b24595abb0888b0",
+    "J8Part48.lean": "d31c71431e7748632472479ce0c4a8d25ecb804acafaa978f73dd32f508a21c4",
+    "J8Part49.lean": "e06358617fbb6dc73ec988e6d5d00dfad0bbe308ab61c9bb95ffebce86dcdaf0",
+    "J8Part50.lean": "65e0ab56dfae45f9ccd3b9cc0ba055248f874bdf8d86eb062d2d793905485e77",
+    "J8Part51.lean": "b92dd70e3f8f6bae41f07d3b76b2d01bf9dc5b8f30da6f2d51b2dac574d78ed2",
+    "J8Part52.lean": "5a22b78e59fc571d1e711e4bc3907930fe71f790a1c5f4a88e7d221297c11293",
+    "J8Part53.lean": "b7cbd9420e27cdc1d97b2176594c34edd8511606c4326de0a74a3b9f4025ae6f",
+    "J8Part54.lean": "5f44a8391bac284c906dee02e32a6f80d856de9b3a0eb818c6e39f65069ca1b6",
+    "J8Part55.lean": "e4062a55748c74a5bced87f5e8f814e5254b1baff878aab5c5d510bfef00f2ea",
+    "J8Part56.lean": "6eef6a259a50eab7abecf87cb1abf51c8d60c265cdc57c026579a69807d84e61",
+    "J8Part57.lean": "1f8b18ea83f90732ddf51e28187f409e38fcfc303742da3b8027a3c8a8f2c2f8",
+    "J8Part58.lean": "8c75b22b7d32d24f73e5083d18a51445247b91afdbfbf513d2ecf984954c9b91",
+    "J8Part59.lean": "5a149cec714c0f29ba629a18c8a5d8c7dc6efb497231d7f448be264bcae0aa78",
+    "J8Part60.lean": "7462ce7e07b360b474d657ef85e6196bc339e46809c8bc20f04b5566b4fd53b3",
+    "J8Part61.lean": "e2ccaca10d513a38ff1aa1a4d73cf7eedcab456610464cc6ab7610075e45008f",
+    "J8Part62.lean": "007968c3b774944b55f74a817349be22b9341543b1bb69976c48769cfbdf5044",
+    "J8Part63.lean": "f183f0351716303ddcd3629b80264885327a751794ae0cfd94cdb43d24cfa825"
+  }
+}
